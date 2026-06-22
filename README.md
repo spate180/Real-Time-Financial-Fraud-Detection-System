@@ -84,7 +84,7 @@ PaySim is a financial transaction simulator written in Java. Clone and build it 
 cd ~/paysim_project
 
 # Clone the PaySim repository (if not already done)
-git clone https://github.com/EdgarLopezPhD/PaySim.git PaySim
+git clone https://github.com/spate180/Real-Time-Financial-Fraud-Detection-System.git PaySim
 
 # Build
 cd PaySim
