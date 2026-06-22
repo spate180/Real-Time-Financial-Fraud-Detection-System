@@ -1,0 +1,5 @@
+sources:
+  - name: paysim           
+    database: paysim_db   
+    tables:
+      - name: transactions_s3

@@ -1,0 +1,11 @@
+transaction_analytics:
+  outputs:
+    dev:
+      type: clickhouse
+      host: localhost
+      port: 8123
+      user: default
+      password: "123456"
+      schema: paysim_db
+      secure: False
+  target: dev

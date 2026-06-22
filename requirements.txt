@@ -1,0 +1,50 @@
+# =============================================
+# LocalStack & AWS SDK Dependencies
+# Python >= 3.8 required
+# =============================================
+
+
+# AWS CLI wrapper for LocalStack (awslocal command)
+awscli-local>=0.22.0
+
+# AWS SDK for Python (Boto3) - interact with LocalStack via Python
+boto3>=1.34.0
+botocore>=1.34.0
+
+# AWS CLI (needed by awscli-local)
+awscli>=1.32.0
+
+# =============================================
+# Optional: Common tools for data pipelines
+# =============================================
+
+# Kafka client (if using Kafka with LocalStack)
+# kafka-python>=2.0.2
+
+# S3FS - access LocalStack S3 like a filesystem
+# s3fs>=2024.1.0
+
+# Requests - general HTTP client
+requests>=2.31.0
+
+# Apache Spark
+pyspark==3.5.1
+
+# Colorsama - color output
+colorama>=0.4.6
+
+# dbt
+dbt-core
+dbt-clickhouse
+
+
+# Dashboard
+streamlit
+pandas
+matplotlib
+seaborn
+clickhouse-connect
+
+# Machine Learning
+xgboost
+scikit-learn
